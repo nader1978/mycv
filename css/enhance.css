@@ -1,0 +1,44 @@
+/* Improvements on top of style.css */
+html, body { overflow-x: hidden; }
+a:focus-visible, button:focus-visible { outline: 3px solid #ffb703; outline-offset: 2px; }
+.navbar .navbar-brand { white-space: nowrap; }
+@media (min-width: 1200px) { .navbar .navbar-brand { font-size: 32px; } }
+.about .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 4px 32px; }
+.about .skill-name small { display: block; font-size: 12px; opacity: .75; }
+.about .skill-item { display: flex; flex-direction: column; justify-content: flex-end; }
+.experience .timeline .service-icon { width: 72px; height: 72px; margin-bottom: 14px; display: flex; align-items: center; justify-content: center; }
+.experience .timeline .service-icon img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.expertise-list { list-style: none; margin: 0 auto 30px; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; max-width: 900px; }
+.expertise-list li { border: 1px solid rgba(255,255,255,.55); color: #fff; padding: 8px 16px; }
+.footer .footer-menu a { color: inherit; }
+@media (prefers-reduced-motion: reduce) { .wow { animation: none !important; visibility: visible !important; } }
+.navbar-light .navbar-nav .nav-link.active { text-decoration: underline; text-underline-offset: 6px; }
+@media (min-width: 1200px) { .navbar-light:not(.nav-sticky) .navbar-nav .nav-link.active { color: #fff !important; } }
+.hero .hero-btn { display: flex; flex-wrap: wrap; gap: 12px; }
+.hero .hero-btn .btn { margin: 0; }
+.experience .timeline .timeline-text .btn, .service .service-text .btn { margin-top: 12px; }
+.experience .timeline .service-icon .fa { font-size: 40px; color: #003366; }
+#team-skills { padding: 60px 0; margin: 0; }
+.erp { padding: 60px 0 30px; }
+.erp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 24px; }
+.erp-card { border: 1px solid #c9d5e2; padding: 26px; display: flex; flex-direction: column; background: #fff; }
+.erp-card .fa { font-size: 30px; color: #003366; margin-bottom: 16px; }
+.erp-card h3 { font-size: 20px; font-weight: 700; margin: 0 0 4px; color: #003366; }
+.erp-card .erp-status { font-size: 13px; font-weight: 600; color: #44586e; margin-bottom: 12px; }
+.erp-card p { margin-bottom: 14px; color: #44586e; }
+.erp-card ul { list-style: none; padding: 0; margin: auto 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.erp-card li { background: #e8eff6; color: #003366; font-size: 13px; padding: 4px 10px; }
+.portfolio { padding-bottom: 60px; }
+.hero .hero-btn { margin-top: 24px; }
+.hero, .hero .container-fluid, .hero .row { height: auto; }
+.hero { padding: 130px 0 50px; }
+.about .skill-name p { line-height: 1.35; height: auto; }
+.price .price-item ul { padding: 0 24px 0 40px; }
+@media (min-width: 992px) { .erp-card:first-child { grid-column: 1 / -1; } }
+@media (max-width: 1199px) { .hero { padding-top: 40px; } }
+.footer .footer-menu p { white-space: nowrap; }
+@media (max-width: 1199px) {
+  .navbar .navbar-brand { font-size: 24px; letter-spacing: 1px; margin: 0; }
+  .navbar > .container-fluid { flex-wrap: wrap; align-items: center; justify-content: space-between; }
+}
+@media (max-width: 575px) { .footer .footer-menu { flex-direction: column; } .footer .footer-menu p { border: 0; } }
